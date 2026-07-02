@@ -1,0 +1,234 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>House Price Prediction</title>
+
+    <!-- CSS -->
+    <link rel="stylesheet" href="style.css">
+
+    <!-- Google Font -->
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap"
+        rel="stylesheet">
+
+    <!-- Font Awesome -->
+    <link rel="stylesheet"
+        href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.6.0/css/all.min.css">
+</head>
+
+<body>
+
+    <!-- ================= NAVBAR ================= -->
+
+    <nav class="navbar">
+
+        <div class="logo">
+            <i class="fa-solid fa-house"></i>
+            HousePredict
+        </div>
+
+        <ul class="nav-links">
+            <li><a href="#">Home</a></li>
+            <li><a href="#predict">Prediction</a></li>
+            <li><a href="#about">About</a></li>
+            <li><a href="#contact">Contact</a></li>
+        </ul>
+
+    </nav>
+
+    <!-- ================= HERO ================= -->
+
+    <section class="hero">
+
+        <div class="hero-content">
+
+            <h1>Predict Your Dream House Price</h1>
+
+            <p>
+                Enter your property details and get an estimated house price instantly.
+            </p>
+
+            <a href="#predict" class="hero-btn">
+                Predict Now
+            </a>
+
+        </div>
+
+    </section>
+
+    <!-- ================= FORM ================= -->
+
+    <section class="prediction-section" id="predict">
+
+        <h2>House Price Prediction</h2>
+
+        <form id="priceForm">
+
+            <div class="input-box">
+                <label>Area (sq.ft)</label>
+                <input type="number" id="area" placeholder="1500">
+            </div>
+
+            <div class="input-box">
+                <label>Bedrooms</label>
+                <input type="number" id="bedrooms" placeholder="3">
+            </div>
+
+            <div class="input-box">
+                <label>Bathrooms</label>
+                <input type="number" id="bathrooms" placeholder="2">
+            </div>
+
+            <div class="input-box">
+                <label>Floors</label>
+                <input type="number" id="floors" placeholder="2">
+            </div>
+
+            <div class="input-box">
+                <label>Parking</label>
+
+                <select id="parking">
+                    <option value="">Select</option>
+                    <option value="Yes">Yes</option>
+                    <option value="No">No</option>
+                </select>
+
+            </div>
+
+            <div class="input-box">
+                <label>House Age</label>
+                <input type="number" id="age" placeholder="5">
+            </div>
+
+            <div class="input-box">
+                <label>City</label>
+
+                <select id="city">
+
+                    <option value="Delhi">Delhi</option>
+                    <option value="Mumbai">Mumbai</option>
+                    <option value="Lucknow">Lucknow</option>
+                    <option value="Bangalore">Bangalore</option>
+                    <option value="Hyderabad">Hyderabad</option>
+
+                </select>
+
+            </div>
+
+            <div class="input-box">
+                <label>Property Type</label>
+
+                <select id="property">
+
+                    <option value="Apartment">Apartment</option>
+                    <option value="Villa">Villa</option>
+                    <option value="Bungalow">Bungalow</option>
+                    <option value="Duplex">Duplex</option>
+
+                </select>
+
+            </div>
+
+            <button type="button" id="predictBtn">
+                <i class="fa-solid fa-calculator"></i>
+                Predict Price
+            </button>
+
+        </form>
+
+    </section>
+
+    <!-- ================= LOADING ================= -->
+
+    <section class="loading-section" id="loadingSection">
+
+        <div class="loader"></div>
+
+        <h3>Calculating Price...</h3>
+
+    </section>
+
+    <!-- ================= RESULT ================= -->
+
+    <section class="result-section" id="resultSection">
+
+        <h2>Prediction Result</h2>
+
+        <div class="result-card">
+
+            <h3>Estimated House Price</h3>
+
+            <h1 id="price">₹0</h1>
+
+            <div class="result-info">
+
+                <div class="box">
+
+                    <h4>Monthly EMI</h4>
+
+                    <p id="emi">₹0</p>
+
+                </div>
+
+                <div class="box">
+
+                    <h4>Price / Sq.ft</h4>
+
+                    <p id="sqft">₹0</p>
+
+                </div>
+
+                <div class="box">
+
+                    <h4>Investment Rating</h4>
+
+                    <p>⭐⭐⭐⭐☆</p>
+
+                </div>
+
+            </div>
+
+        </div>
+
+    </section>
+
+    <!-- ================= ABOUT ================= -->
+
+    <section class="about-section" id="about">
+
+        <h2>About Project</h2>
+
+        <p>
+
+            This House Price Prediction project is developed using HTML,
+            CSS and JavaScript. It estimates the property price based on
+            user inputs such as area, bedrooms, city, parking and house age.
+
+        </p>
+
+    </section>
+
+    <!-- ================= FOOTER ================= -->
+
+    <footer id="contact">
+
+        <h3>HousePredict</h3>
+        
+        <div class="social-icons">
+
+            <i class="fa-brands fa-facebook"></i>
+            <i class="fa-brands fa-instagram"></i>
+            <i class="fa-brands fa-github"></i>
+            <i class="fa-brands fa-linkedin"></i>
+
+        </div>
+
+    </footer>
+
+    <script src="script.js"></script>
+
+</body>
+
+</html>
